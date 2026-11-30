@@ -1,4 +1,5 @@
 /home/alumnot/IdeaProjects/SpringSecurity/EXAMEN-1ev-ALUMNO/src/main/java/es/daw/bibliotecajdbc/BibliotecaJdbcApplication.java
+/home/alumnot/IdeaProjects/SpringSecurity/EXAMEN-1ev-ALUMNO/src/main/java/es/daw/bibliotecajdbc/SeguridadTest.java
 /home/alumnot/IdeaProjects/SpringSecurity/EXAMEN-1ev-ALUMNO/src/main/java/es/daw/bibliotecajdbc/config/SecurityConfig.java
 /home/alumnot/IdeaProjects/SpringSecurity/EXAMEN-1ev-ALUMNO/src/main/java/es/daw/bibliotecajdbc/config/WebConfig.java
 /home/alumnot/IdeaProjects/SpringSecurity/EXAMEN-1ev-ALUMNO/src/main/java/es/daw/bibliotecajdbc/controller/AutorController.java

@@ -1,0 +1,36 @@
+-------------------------------------------------------------------------------
+Test set: es.daw.bibliotecajdbc.SeguridadTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 1.720 s <<< FAILURE! -- in es.daw.bibliotecajdbc.SeguridadTest
+es.daw.bibliotecajdbc.SeguridadTest.userNoPuedeAbrirFormularioDeAlta -- Time elapsed: 0.004 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<403> but was:<302>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$0(StatusResultMatchers.java:600)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at es.daw.bibliotecajdbc.SeguridadTest.userNoPuedeAbrirFormularioDeAlta(SeguridadTest.java:52)
+
+es.daw.bibliotecajdbc.SeguridadTest.userNoPuedeBorrarAunqueConozcaLaUrl -- Time elapsed: 0.003 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<403> but was:<302>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$0(StatusResultMatchers.java:600)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at es.daw.bibliotecajdbc.SeguridadTest.userNoPuedeBorrarAunqueConozcaLaUrl(SeguridadTest.java:59)
+
+es.daw.bibliotecajdbc.SeguridadTest.userPuedeVerLibros -- Time elapsed: 0.003 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<302>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$0(StatusResultMatchers.java:600)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at es.daw.bibliotecajdbc.SeguridadTest.userPuedeVerLibros(SeguridadTest.java:45)
+
+es.daw.bibliotecajdbc.SeguridadTest.adminPuedeBorrar -- Time elapsed: 0.002 s <<< FAILURE!
+java.lang.AssertionError: Redirected URL expected:</libros> but was:</login>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.result.MockMvcResultMatchers.lambda$redirectedUrl$0(MockMvcResultMatchers.java:132)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at es.daw.bibliotecajdbc.SeguridadTest.adminPuedeBorrar(SeguridadTest.java:68)
+
